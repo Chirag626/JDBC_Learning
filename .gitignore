@@ -1,0 +1,19 @@
+# Ignore database configuration file (contains sensitive credentials)
+db.properties
+
+# Compiled Java class files
+*.class
+
+# Build folders
+bin/
+out/
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
